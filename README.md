@@ -11,6 +11,7 @@ I build fast, mobile-ready websites for Abuja businesses (lounges, restaurants, 
 ### Live Concept Demos
 * 🍽 **Ember & Palm**: poolside dining concept with menu tabs and direct table booking ([Live Preview](https://demodemo01.vercel.app))
 * 💆 **Serein Spa**: wellness showcase with treatment tiers and instant appointment requests ([Live Preview](https://demodemo02.vercel.app))
+* 🩺 **Brightwell Family Clinic**: one-page website concept for a family clinic in Wuse 2 ([Live Preview](https://brightwellclinic-demo.vercel.app))
 * 🎷 **Aurelia House**: upscale hospitality layout built for event schedules and private inquiries ([Live Preview](https://demoshowcasewebsite.vercel.app))
 * 🛍 **Sable & Stone**: boutique catalogue with one-tap WhatsApp ordering ([Live Preview](https://demodemo003.vercel.app))
 * 💞 **Queen Bee**: smooth mobile onboarding with a multi-step sign-up flow ([Live Preview](https://queenbeematchmaking.netlify.app))
