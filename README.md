@@ -29,3 +29,5 @@ I build fast, mobile-ready websites for Abuja businesses (lounges, restaurants, 
 ### Get in Touch
 * 🌐 **Portfolio:** [robbuilds.vercel.app](https://robbuilds.vercel.app)
 * 💬 **WhatsApp:** [+234 803 481 7841](https://api.whatsapp.com/send?phone=2348034817841&text=Hi%20R.O.B%2C%20I%20saw%20your%20GitHub%20and%20want%20to%20discuss%20a%20website.)
+* 📧 **Email:** [robbuilds.systems@gmail.com](mailto:robbuilds.systems@gmail.com)
+* 📸 **Instagram:** [@robbuilds.systems](https://www.instagram.com/robbuilds.systems)
